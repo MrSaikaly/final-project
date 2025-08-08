@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> To-Do List App</title>
+        <meta charset="UTF-8">
+        <meta name="task-manager" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body id="page_body" class="light-theme">
+        <h1>Task Manager</h1>
+
+        <div id="nav-div" class="button-container">
+            <button id="add_but" onclick="addTask()">Add Task</button>
+            <button id="edit_but" onclick="editTask()">Edit Task</button>
+            <button id="completed_but" onclick="markCompleted()">Mark Completed</button>
+            <button id="delete_but" onclick="deleteTask()">Delete Task</button>
+            <button id="toggle_but" onclick="toggleTheme()">Toggle Theme</button>
+        </div>
+
+        <div id="information-div" class="info-container">
+            <label id="task-lable">Task</label>
+            <input type="text" id="task_text" style="width: 65%; height:60%; font-size: large;"></input> <br>
+            <input type="checkbox" id="complete_cb">Completed </input>
+            <br>         
+        </div>
+        <div>
+            <table id="view_table">
+                <tr>
+                    <th style="width: 80%;"> Task Information</th>
+                    <th style="width: 80%;"> Status</th>
+                </tr>
+            </table>
+        </div>
+
+         <script src="./script.js"></script>
+    </body>
+    <footer>
+
+    </footer>
+</html>
